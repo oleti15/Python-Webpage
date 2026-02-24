@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>List Operations</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="app">
+  <div class="sidebar">
+    <a href="list.html">List</a>
+    <a href="set.html">Set</a>
+    <a href="tuple.html">Tuple</a>
+    <a href="string.html">String</a>
+    <body class="list-page">
+    <body class="inner-page">
+
+  </div>
+  <div class="noise"></div>
+
+
+  <div class="content">
+    <h2>List Operations</h2>
+
+    <input id="input" placeholder="e.g. 1,2,3">
+    <input id="value" placeholder="value">
+    <input id="index" placeholder="index">
+    <input id="start" placeholder="slice start">
+    <input id="end" placeholder="slice end">
+
+    <br><br>
+
+    <button onclick="appendItem()">append</button>
+    <button onclick="insertItem()">insert</button> 
+    <button onclick="removeItem()">remove</button>
+    <button onclick="popItem()">pop</button>
+    <button onclick="indexItem()">index</button>
+    <button onclick="sortList()">sort</button>
+    <button onclick="reverseList()">reverse</button>
+    <button onclick="sliceList()">slice</button>
+    <button onclick="clearList()">clear</button>
+    <button onclick="extendList()">extend</button>
+    <button onclick="minList()">min</button>
+    <button onclick="maxList()">max</button>
+    <button onclick="countItem()">count</button>
+
+    <br><br>
+    <button onclick="history.back()">⬅ Back</button>
+
+    <div id="keyboard" class="keyboard"></div>
+    <div id="output" class="output"></div>
+  </div>
+</div>
+  <!-- Your page logic -->
+  <script src="../js/list.js"></script>
+
+  <!-- Sound effects -->
+  <script src="../js/sound.js"></script>
+</body>
+</html>
+
+
+<script src="../js/keyboard.js"></script>
+<script src="../js/list.js"></script>
+</body>
+</html>

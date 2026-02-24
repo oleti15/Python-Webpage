@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Set Operations</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="sidebar">
+    <a href="list.html">List</a>
+    <a href="set.html" class="active">Set</a>
+    <a href="tuple.html">Tuple</a>
+    <a href="string.html">String</a>
+    <body class="set-page">
+    <body class="inner-page">
+
+
+  </div>
+  <div class="noise"></div>
+
+  <div class="content">
+    <h2>Set Operations</h2>
+
+    <!-- SET 1 -->
+    <input id="input" placeholder="Set A (e.g. 1,2,3)">
+
+    <!-- SET 2 -->
+    <input id="value" placeholder="Set B (e.g. 3,4,5)">
+
+    <br><br>
+
+    <!-- BASIC -->
+    <button onclick="addItem()">add</button>
+    <button onclick="updateSet()">update</button>
+    <button onclick="popSet()">pop</button>
+    <button onclick="removeItem()">remove</button>
+    <button onclick="clearSet()">clear</button>
+
+    <hr>
+
+    <!-- SET OPERATIONS -->
+    <button onclick="unionSet()">union</button>
+    <button onclick="intersectionSet()">intersection</button>
+    <button onclick="differenceSet()">difference</button>
+    <button onclick="symDiffSet()">symmetric difference</button>
+
+    <br><br>
+    <button onclick="history.back()">⬅ Back</button>
+
+    <div id="keyboard" class="keyboard"></div>
+    <div id="output" class="output"></div>
+  </div>
+    <!-- Your page logic -->
+  <script src="../js/list.js"></script>
+
+  <!-- Sound effects -->
+  <script src="../js/sound.js"></script>
+</body>
+</html>
+
+
+</div>
+
+<script src="../js/keyboard.js"></script>
+<script src="../js/set.js"></script>
+</body>
+</html>
